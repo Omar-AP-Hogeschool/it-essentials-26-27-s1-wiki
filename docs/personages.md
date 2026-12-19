@@ -2,8 +2,6 @@
 
 De belangrijkste personages uit dit universum.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
 | Naam | Rol | Eerste verschijning | Status |
 |---|---|---|---|
 | Anthony Joshua | Olympisch kampioen (2012) en voormalig wereldkampioen zwaargewicht | Profdebuut op 5 oktober 2013 | Actief |
